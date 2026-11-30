@@ -44,7 +44,7 @@ are links and metadata, under their publishers' separate rights.
 | `official-support-teams`: [STE support teams](https://www.asd-ste100.org/STEWorkingGroups.html) | current; direct-content | Yes | National and multi-country support arrangements. |
 | `official-terms-reference`: [STEMG terms of reference](https://www.asd-ste100.org/STEMG_ToR.html) | current; direct-content | Yes | Maintenance responsibilities and governance. |
 | `official-training`: [STE training guidance](https://www.asd-ste100.org/STE_training.html) | current; direct-content | Yes | Training arrangements and selection guidance. |
-| `official-trainers`: [Accredited trainers](https://www.asd-ste100.org/STEtrainers.html) | current; direct-content | Yes | Current directory; membership is not a tool endorsement. |
+| `official-trainers`: [Accredited trainers](https://www.asd-ste100.org/STEtrainers.html) | current; direct-content | Yes | Directory revision reviewed 2026-11-30: one UK trainer listing added. Membership is not a tool endorsement. |
 | `official-tools`: [STE tools policy](https://www.asd-ste100.org/STEsoftware.html) | current; direct-content | Yes | Tool limitations, configuration questions, and nonendorsement. |
 | `official-faq`: [Current STE FAQ](https://www.asd-ste100.org/STE_faq.html) | current; direct-content | Yes | Current edition, publication schedule, terminology, and limitations. |
 | `official-downloads`: [Downloads and usage notice](https://www.asd-ste100.org/STE_downloads.html) | current; direct-content | Yes | Copy request, change proposal channels, AI paper, and rights notice. |

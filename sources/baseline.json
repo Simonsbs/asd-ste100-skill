@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "fingerprint_version": 1,
-  "reviewed_at": "2026-11-16T08:11:43+00:00",
+  "reviewed_at": "2026-11-30T07:00:56+00:00",
   "sources": {
     "issue9-pdf": {
       "status": 200,
@@ -101,8 +101,8 @@
     },
     "official-trainers": {
       "status": 200,
-      "sha256": "d593ea94b450e62af00f7f8a1cdb58d9350ae8a25eba9c9d2001f5796154211c",
-      "bytes": 23794,
+      "sha256": "9663e74ecfbdb3603c05fb7c39c606b2dc22219e7a92d0665642581d0d3d0955",
+      "bytes": 24602,
       "kind": "html",
       "content_type": "text/html",
       "final_url": "https://www.asd-ste100.org/STEtrainers.html"
@@ -118,7 +118,7 @@
     "zenodo-latest-api": {
       "status": 200,
       "sha256": "5f412943085e079af5a7c87aadaff162b0dca629f68ce71634cddf30e8c54e43",
-      "bytes": 5497,
+      "bytes": 5505,
       "kind": "json",
       "content_type": "application/json",
       "final_url": "https://zenodo.org/api/records/23666006"
