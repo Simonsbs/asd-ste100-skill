@@ -4,7 +4,8 @@ An independent, open-source Codex skill for drafting, revising, and reviewing
 technical English with ASD-STE100 as its reference. It supports a source-based
 review and a clearly labeled principles-only rewrite when the standard is absent.
 
-**Reference edition:** Issue 9, 2025-01-15. **Research date:** 2026-11-16.
+**Reference edition:** Issue 9, 2025-01-15. **Initial research:** 2026-11-16.
+**Latest publisher and research discovery:** 2026-12-14.
 The current official FAQ schedules Issue 10 for January 2028; a schedule is not a
 published edition. [Official FAQ](https://www.asd-ste100.org/STE_faq.html)
 

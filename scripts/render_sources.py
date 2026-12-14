@@ -15,7 +15,7 @@ def render(catalog: dict) -> str:
     monitored = sum(bool(item.get("monitor")) for item in sources)
     lines = [
         "# Source and documentation index", "",
-        f"Research date: **{catalog['researched_on']}**. **{len(sources)} sources**, including **{monitored} monitored sources**.", "",
+        f"Initial research date: **{catalog['researched_on']}**. **{len(sources)} sources**, including **{monitored} monitored sources**.", "",
         catalog["scope"], "",
         "## What was checked", "",
         "All 11 HTML locations in the official sitemap were retrieved, along with the",
@@ -41,6 +41,18 @@ def render(catalog: dict) -> str:
         "mean that every claim on the page has been independently validated. All entries",
         "are links and metadata, under their publishers' separate rights.", "",
     ]
+    discovery = catalog.get("discovery_review")
+    if discovery:
+        lines.extend([
+            "## Latest publisher and research discovery", "",
+            f"Reviewed **{discovery['reviewed_on']}**. {discovery['summary']}", "",
+            "The per-source dates and evidence levels below identify what was checked.",
+            "This refresh does not imply that every linked publication was read in full.", "",
+        ])
+        if discovery.get("access_limitations"):
+            lines.extend(["Access limitations:", ""])
+            lines.extend("- " + item for item in discovery["access_limitations"])
+            lines.append("")
     for category in dict.fromkeys(item["category"] for item in sources):
         lines.extend(["## " + category.replace("-", " ").title(), "", "| ID and source | Status and access evidence | Daily monitor | Purpose and limits |", "| --- | --- | --- | --- |"])
         for item in sources:

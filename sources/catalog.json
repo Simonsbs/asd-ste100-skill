@@ -291,10 +291,10 @@
       "status": "current",
       "kind": "html",
       "monitor": false,
-      "verification": "link-discovery",
-      "checked_on": "2026-11-16",
+      "verification": "direct-retrieval",
+      "checked_on": "2026-12-14",
       "rights": "Link and metadata only; publisher rights remain separate.",
-      "notes": "Linked from the official STE about page. Owner context, not a replacement for the standard."
+      "notes": "Publisher entrypoint retrieved on 2026-12-14. Owner context, not a replacement for the standard."
     },
     {
       "id": "asd-issue9-release",
@@ -305,9 +305,9 @@
       "kind": "html",
       "monitor": false,
       "verification": "direct-retrieval",
-      "checked_on": "2026-11-16",
+      "checked_on": "2026-12-14",
       "rights": "Link and metadata only; publisher rights remain separate.",
-      "notes": "Publisher page retrieved directly; browser search access was restricted. Release context only."
+      "notes": "Issue 9 publisher announcement retrieved on 2026-12-14. Release context only."
     },
     {
       "id": "uninettuno-writers",
@@ -318,9 +318,9 @@
       "kind": "html",
       "monitor": false,
       "verification": "publisher-search",
-      "checked_on": "2026-11-16",
+      "checked_on": "2026-12-14",
       "rights": "Link and metadata only; publisher rights remain separate.",
-      "notes": "Official-site training link. Check course dates and fees with the provider; no enrollment performed."
+      "notes": "Official-site course link. Direct access returned an empty HTTP 202 or verification challenge on 2026-12-14; publisher-index discovery only. Confirm future dates and terms with the provider."
     },
     {
       "id": "uninettuno-trainers",
@@ -330,10 +330,10 @@
       "status": "context",
       "kind": "html",
       "monitor": false,
-      "verification": "link-discovery",
-      "checked_on": "2026-11-16",
+      "verification": "publisher-search",
+      "checked_on": "2026-12-14",
       "rights": "Link and metadata only; publisher rights remain separate.",
-      "notes": "Official-site training link. Trainer certification is separate from this skill."
+      "notes": "Official-site trainer-course link. Direct access returned an empty HTTP 202 on 2026-12-14; publisher-index discovery only. Trainer certification is separate from this skill."
     },
     {
       "id": "uninettuno-brochure",
@@ -349,6 +349,32 @@
       "notes": "Provider brochure indexed in search; dates and terms require current confirmation."
     },
     {
+      "id": "research-2026-dictionary",
+      "title": "Lexical Management in a Controlled Dictionary: A Diachronic Study of ASD-STE100 Entries for Letters A-C (From First Release to Issue 9)",
+      "url": "https://ceur-ws.org/Vol-4219/paper4.pdf",
+      "category": "research",
+      "status": "context",
+      "kind": "binary",
+      "monitor": false,
+      "verification": "direct-content",
+      "checked_on": "2026-12-14",
+      "rights": "Link and metadata only; publisher rights remain separate.",
+      "notes": "Zambrini and Chiarello, MDTT 2026. Abstract, conclusion, and bibliographic details reviewed. Study of A-C entries across thirteen editions, 1986-2025; context only, not a new dictionary or adopted rule change. Paper CC BY 4.0 does not license the ASD standard."
+    },
+    {
+      "id": "research-2026-proceedings",
+      "title": "MDTT 2026 proceedings and paper index",
+      "url": "https://ceur-ws.org/Vol-4219/",
+      "category": "research",
+      "status": "context",
+      "kind": "html",
+      "monitor": false,
+      "verification": "direct-content",
+      "checked_on": "2026-12-14",
+      "rights": "Link and metadata only; publisher rights remain separate.",
+      "notes": "Publisher index for the Zadar conference, 2026-06-25 to 2026-06-26; proceedings published 2026-07-02. Identifies the dictionary-history paper and authors; not a standard or new edition."
+    },
+    {
       "id": "research-2025",
       "title": "From Specification to Standard: A Meta-Terminological Evolution in ASD-STE100 Issue 9",
       "url": "https://ceur-ws.org/Vol-3990/short24.pdf",
@@ -356,10 +382,10 @@
       "status": "context",
       "kind": "binary",
       "monitor": false,
-      "verification": "publisher-search",
-      "checked_on": "2026-11-16",
+      "verification": "direct-retrieval",
+      "checked_on": "2026-12-14",
       "rights": "Link and metadata only; publisher rights remain separate.",
-      "notes": "Zambrini and Chiarello, MDTT 2025. First-party research on Issue 9 terminology; CC BY 4.0 paper, not the standard license."
+      "notes": "Zambrini and Chiarello, MDTT 2025. Publisher PDF retrieved on 2026-12-14. First-party Issue 9 terminology research; the paper license does not license the standard."
     },
     {
       "id": "research-2023",
@@ -369,10 +395,10 @@
       "status": "historical",
       "kind": "binary",
       "monitor": false,
-      "verification": "publisher-search",
-      "checked_on": "2026-11-16",
+      "verification": "direct-retrieval",
+      "checked_on": "2026-12-14",
       "rights": "Link and metadata only; publisher rights remain separate.",
-      "notes": "Zambrini and Chiarello. Issue 8 pilot work provides historical context for later changes."
+      "notes": "Zambrini and Chiarello, MDTT 2023. Publisher PDF retrieved on 2026-12-14. Issue 8 pilot work is historical context, not current rule authority."
     },
     {
       "id": "related-s1000d",
@@ -382,10 +408,10 @@
       "status": "context",
       "kind": "html",
       "monitor": false,
-      "verification": "link-discovery",
-      "checked_on": "2026-11-16",
+      "verification": "direct-retrieval",
+      "checked_on": "2026-12-14",
       "rights": "Link and metadata only; publisher rights remain separate.",
-      "notes": "Related technical-publications framework. Verify the applicable edition and project requirement separately."
+      "notes": "Publisher site retrieved on 2026-12-14. Related technical-publications framework; verify the applicable edition and project requirement separately."
     },
     {
       "id": "related-ata",
@@ -395,10 +421,10 @@
       "status": "context",
       "kind": "html",
       "monitor": false,
-      "verification": "publisher-search",
-      "checked_on": "2026-11-16",
+      "verification": "direct-retrieval",
+      "checked_on": "2026-12-14",
       "rights": "Link and metadata only; publisher rights remain separate.",
-      "notes": "Publisher describes content and information-exchange requirements. Paid publication; full text not reviewed."
+      "notes": "The pinned publisher record was retrieved on 2026-12-14. It is not a claim that this is the latest ATA revision. Paid full text was not reviewed."
     },
     {
       "id": "related-iso-chc",
@@ -409,9 +435,22 @@
       "kind": "html",
       "monitor": false,
       "verification": "publisher-search",
-      "checked_on": "2026-11-16",
+      "checked_on": "2026-12-14",
       "rights": "Link and metadata only; publisher rights remain separate.",
-      "notes": "Controlled human communication and stylistic guidelines. Separate standard; paid full text not reviewed."
+      "notes": "Publisher-index record reviewed on 2026-12-14; direct access returned HTTP 403. Related published standard, with a separately listed draft revision. Paid full text was not reviewed."
+    },
+    {
+      "id": "related-iso-chc-draft",
+      "title": "ISO/DIS 24620-4 proposed revision record",
+      "url": "https://www.iso.org/standard/89663.html",
+      "category": "related-standards",
+      "status": "draft",
+      "kind": "html",
+      "monitor": false,
+      "verification": "publisher-search",
+      "checked_on": "2026-12-14",
+      "rights": "Link and metadata only; publisher rights remain separate.",
+      "notes": "Publisher search identifies a proposed replacement for ISO 24620-4:2023. Direct access is blocked; exact current stage and full text were not verified. Do not treat it as a published replacement or an ASD-STE100 update."
     },
     {
       "id": "legacy-about",
@@ -712,5 +751,18 @@
       "rights": "Link and metadata only; publisher rights remain separate.",
       "notes": "Independent project surfaced in search. No source code or behavior reviewed."
     }
-  ]
+  ],
+  "discovery_review": {
+    "reviewed_on": "2026-12-14",
+    "summary": "Added a first-party 2026 study of dictionary history, its publisher proceedings record, and a draft revision record for the related ISO standard. All 15 monitored official sources were unchanged; no new ASD-STE100 edition or rule change was found.",
+    "added_source_ids": [
+      "research-2026-proceedings",
+      "research-2026-dictionary",
+      "related-iso-chc-draft"
+    ],
+    "access_limitations": [
+      "UNINETTUNO course pages returned empty HTTP 202 responses or a browser verification challenge. Existing publisher-index records were reviewed instead; course dates and terms were not confirmed by direct access.",
+      "ISO direct retrieval returned HTTP 403. Its standard and draft records were checked through publisher search results only; the draft is not treated as a published replacement or an ASD-STE100 rule change."
+    ]
+  }
 }

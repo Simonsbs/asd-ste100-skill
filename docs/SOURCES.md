@@ -1,6 +1,6 @@
 # Source and documentation index
 
-Research date: **2026-11-16**. **54 sources**, including **15 monitored sources**.
+Initial research date: **2026-11-16**. **57 sources**, including **15 monitored sources**.
 
 Complete 11-page official sitemap and its linked documents as retrieved on the research date, plus discovered official legacy material, selected related publishers, the standard bibliography and research/community discovery. Not every internet mention.
 
@@ -33,6 +33,18 @@ the standard's copyright and special usage rights alongside the Zenodo license.
 Monitored means included in the automated retrieval and hash check. It does not
 mean that every claim on the page has been independently validated. All entries
 are links and metadata, under their publishers' separate rights.
+
+## Latest publisher and research discovery
+
+Reviewed **2026-12-14**. Added a first-party 2026 study of dictionary history, its publisher proceedings record, and a draft revision record for the related ISO standard. All 15 monitored official sources were unchanged; no new ASD-STE100 edition or rule change was found.
+
+The per-source dates and evidence levels below identify what was checked.
+This refresh does not imply that every linked publication was read in full.
+
+Access limitations:
+
+- UNINETTUNO course pages returned empty HTTP 202 responses or a browser verification challenge. Existing publisher-index records were reviewed instead; course dates and terms were not confirmed by direct access.
+- ISO direct retrieval returned HTTP 403. Its standard and draft records were checked through publisher search results only; the draft is not treated as a published replacement or an ASD-STE100 rule change.
 
 ## Official Site
 
@@ -74,31 +86,34 @@ are links and metadata, under their publishers' separate rights.
 
 | ID and source | Status and access evidence | Daily monitor | Purpose and limits |
 | --- | --- | --- | --- |
-| `asd-owner-page`: [ASD owner overview](https://www.asd-europe.org/standards-specifications/simplified-technical-english/) | current; link-discovery | No | Linked from the official STE about page. Owner context, not a replacement for the standard. |
-| `asd-issue9-release`: [ASD Issue 9 release announcement](https://www.asd-europe.org/news-media/news-events/news/simplified-technical-english-asd-ste100-issue-9) | current; direct-retrieval | No | Publisher page retrieved directly; browser search access was restricted. Release context only. |
+| `asd-owner-page`: [ASD owner overview](https://www.asd-europe.org/standards-specifications/simplified-technical-english/) | current; direct-retrieval | No | Publisher entrypoint retrieved on 2026-12-14. Owner context, not a replacement for the standard. |
+| `asd-issue9-release`: [ASD Issue 9 release announcement](https://www.asd-europe.org/news-media/news-events/news/simplified-technical-english-asd-ste100-issue-9) | current; direct-retrieval | No | Issue 9 publisher announcement retrieved on 2026-12-14. Release context only. |
 
 ## Training
 
 | ID and source | Status and access evidence | Daily monitor | Purpose and limits |
 | --- | --- | --- | --- |
-| `uninettuno-writers`: [UNINETTUNO writer course](https://www.uninettunouniversity.net/en/basic-course-for-technical-writers.aspx) | context; publisher-search | No | Official-site training link. Check course dates and fees with the provider; no enrollment performed. |
-| `uninettuno-trainers`: [UNINETTUNO trainer course](https://www.uninettunouniversity.net/en/train-the-trainer-course.aspx) | context; link-discovery | No | Official-site training link. Trainer certification is separate from this skill. |
+| `uninettuno-writers`: [UNINETTUNO writer course](https://www.uninettunouniversity.net/en/basic-course-for-technical-writers.aspx) | context; publisher-search | No | Official-site course link. Direct access returned an empty HTTP 202 or verification challenge on 2026-12-14; publisher-index discovery only. Confirm future dates and terms with the provider. |
+| `uninettuno-trainers`: [UNINETTUNO trainer course](https://www.uninettunouniversity.net/en/train-the-trainer-course.aspx) | context; publisher-search | No | Official-site trainer-course link. Direct access returned an empty HTTP 202 on 2026-12-14; publisher-index discovery only. Trainer certification is separate from this skill. |
 | `uninettuno-brochure`: [UNINETTUNO STE course brochure](https://www.uninettunouniversity.net/Data/Sites/1/GalleryImages/ASD-STE100/ASD-STE100-Brochure_v_23.pdf) | context; publisher-search | No | Provider brochure indexed in search; dates and terms require current confirmation. |
 
 ## Research
 
 | ID and source | Status and access evidence | Daily monitor | Purpose and limits |
 | --- | --- | --- | --- |
-| `research-2025`: [From Specification to Standard: A Meta-Terminological Evolution in ASD-STE100 Issue 9](https://ceur-ws.org/Vol-3990/short24.pdf) | context; publisher-search | No | Zambrini and Chiarello, MDTT 2025. First-party research on Issue 9 terminology; CC BY 4.0 paper, not the standard license. |
-| `research-2023`: [MDTT 2023 subject-field review paper](https://ceur-ws.org/Vol-3427/short2.pdf) | historical; publisher-search | No | Zambrini and Chiarello. Issue 8 pilot work provides historical context for later changes. |
+| `research-2026-dictionary`: [Lexical Management in a Controlled Dictionary: A Diachronic Study of ASD-STE100 Entries for Letters A-C (From First Release to Issue 9)](https://ceur-ws.org/Vol-4219/paper4.pdf) | context; direct-content | No | Zambrini and Chiarello, MDTT 2026. Abstract, conclusion, and bibliographic details reviewed. Study of A-C entries across thirteen editions, 1986-2025; context only, not a new dictionary or adopted rule change. Paper CC BY 4.0 does not license the ASD standard. |
+| `research-2026-proceedings`: [MDTT 2026 proceedings and paper index](https://ceur-ws.org/Vol-4219/) | context; direct-content | No | Publisher index for the Zadar conference, 2026-06-25 to 2026-06-26; proceedings published 2026-07-02. Identifies the dictionary-history paper and authors; not a standard or new edition. |
+| `research-2025`: [From Specification to Standard: A Meta-Terminological Evolution in ASD-STE100 Issue 9](https://ceur-ws.org/Vol-3990/short24.pdf) | context; direct-retrieval | No | Zambrini and Chiarello, MDTT 2025. Publisher PDF retrieved on 2026-12-14. First-party Issue 9 terminology research; the paper license does not license the standard. |
+| `research-2023`: [MDTT 2023 subject-field review paper](https://ceur-ws.org/Vol-3427/short2.pdf) | historical; direct-retrieval | No | Zambrini and Chiarello, MDTT 2023. Publisher PDF retrieved on 2026-12-14. Issue 8 pilot work is historical context, not current rule authority. |
 
 ## Related Standards
 
 | ID and source | Status and access evidence | Daily monitor | Purpose and limits |
 | --- | --- | --- | --- |
-| `related-s1000d`: [S1000D official site](https://s1000d.org/) | context; link-discovery | No | Related technical-publications framework. Verify the applicable edition and project requirement separately. |
-| `related-ata`: [ATA iSpec 2200 publisher record](https://publications.airlines.org/products/ispec-2200-information-standards-for-aviation-maintenance-revision-2025-1) | context; publisher-search | No | Publisher describes content and information-exchange requirements. Paid publication; full text not reviewed. |
-| `related-iso-chc`: [ISO 24620-4:2023 publisher record](https://www.iso.org/standard/79087.html) | context; publisher-search | No | Controlled human communication and stylistic guidelines. Separate standard; paid full text not reviewed. |
+| `related-s1000d`: [S1000D official site](https://s1000d.org/) | context; direct-retrieval | No | Publisher site retrieved on 2026-12-14. Related technical-publications framework; verify the applicable edition and project requirement separately. |
+| `related-ata`: [ATA iSpec 2200 publisher record](https://publications.airlines.org/products/ispec-2200-information-standards-for-aviation-maintenance-revision-2025-1) | context; direct-retrieval | No | The pinned publisher record was retrieved on 2026-12-14. It is not a claim that this is the latest ATA revision. Paid full text was not reviewed. |
+| `related-iso-chc`: [ISO 24620-4:2023 publisher record](https://www.iso.org/standard/79087.html) | context; publisher-search | No | Publisher-index record reviewed on 2026-12-14; direct access returned HTTP 403. Related published standard, with a separately listed draft revision. Paid full text was not reviewed. |
+| `related-iso-chc-draft`: [ISO/DIS 24620-4 proposed revision record](https://www.iso.org/standard/89663.html) | draft; publisher-search | No | Publisher search identifies a proposed replacement for ISO 24620-4:2023. Direct access is blocked; exact current stage and full text were not verified. Do not treat it as a published replacement or an ASD-STE100 update. |
 
 ## Historical
 
